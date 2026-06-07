@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Uji Coba Web di Android</title>
+
+    <style>
+        body {
+            font-family: sans-serif;
+            text-align: center;
+            background-color: #1e1e2e; /* Warna background gelap */
+            color: #cdd6f4; /* Warna teks terang */
+            padding-top: 50px;
+        }
+        button {
+            background-color: #89b4fa;
+            color: #11111b;
+            border: none;
+            padding: 12px 24px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        button:active {
+            background-color: #b4befe; /* Efek pas diklik */
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Testing Web via Android 🚀</h1>
+    <p>Kalau tombol di bawah diklik, JavaScript-nya bakal jalan.</p>
+    
+    <button id="tombolTes">Klik Saya!</button>
+
+    <script>
+        // Mengambil elemen tombol berdasarkan ID-nya
+        const tombol = document.getElementById('tombolTes');
+
+        // Menambahkan fungsi ketika tombol diklik
+        tombol.addEventListener('click', function() {
+            alert('Mantap! JavaScript berhasil berjalan di HP-mu! 🎉');
+        });
+    </script>
+
+</body>
+</html>
